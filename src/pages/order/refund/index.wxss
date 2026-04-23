@@ -1,0 +1,7 @@
+.field {
+  margin-top: 16rpx;
+  height: 88rpx;
+  padding: 0 24rpx;
+  border-radius: 24rpx;
+  background: #fff7f1;
+}

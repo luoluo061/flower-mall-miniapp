@@ -1,0 +1,7 @@
+<view class="page-shell">
+  <section-card title="退款申请" caption="当前对接 orderRefund backbone，退款金额与状态以后端为准。">
+    <view class="section-caption">订单 ID：{{orderId}}</view>
+    <input class="field" placeholder="请输入退款原因" bindinput="onReasonInput" value="{{reason}}" />
+    <button class="primary-button" style="margin-top: 20rpx;" bindtap="submitRefund">提交退款申请</button>
+  </section-card>
+</view>

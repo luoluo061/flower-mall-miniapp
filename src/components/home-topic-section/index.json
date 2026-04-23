@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "home-editorial-block": "/components/home-editorial-block/index",
+    "home-product-showcase": "/components/home-product-showcase/index"
+  }
+}

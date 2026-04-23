@@ -1,0 +1,29 @@
+<view class="page-shell">
+  <section-card title="我的资产" caption="mine 页只做入口聚合，不承接复杂业务规则。">
+    <view class="hero-title">{{profile.nickName || profile.name || (isLoggedIn ? "当前用户" : "未登录用户")}}</view>
+    <view class="hero-subtitle">手机号：{{profile.phone || "待登录"}} · memberId：{{profile.memberId || "待生成"}}</view>
+    <view class="hero-subtitle">状态：{{isLoggedIn ? "已登录" : "未登录"}} · isAuth：{{profile.isAuth || 0}}</view>
+    <view style="display:flex; gap:16rpx; margin-top: 24rpx;">
+      <button wx:if="{{!isLoggedIn}}" class="primary-button" bindtap="openLogin">登录</button>
+      <button wx:if="{{isLoggedIn}}" class="primary-button" bindtap="openMember">会员中心</button>
+      <button class="secondary-button" bindtap="openOrders">我的订单</button>
+    </view>
+  </section-card>
+
+  <view style="height: 20rpx;"></view>
+
+  <view class="list-gap">
+    <view class="section-card" bindtap="openMember">
+      <view class="section-title">会员</view>
+      <view class="section-caption">member / privilege 概览入口</view>
+    </view>
+    <view class="section-card" bindtap="openPoints">
+      <view class="section-title">积分</view>
+      <view class="section-caption">points summary 与后续 ledger 入口</view>
+    </view>
+    <view class="section-card" bindtap="openCoupon">
+      <view class="section-title">优惠券</view>
+      <view class="section-caption">coupon list 骨架与待接接口说明</view>
+    </view>
+  </view>
+</view>

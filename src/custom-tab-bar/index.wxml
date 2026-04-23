@@ -1,0 +1,12 @@
+<view class="custom-tabbar">
+  <view
+    wx:for="{{list}}"
+    wx:key="key"
+    class="tabbar-item {{selected === index ? 'active' : ''}}"
+    data-index="{{index}}"
+    bindtap="switchTab"
+  >
+    <view class="tabbar-icon icon-{{item.key}}"></view>
+    <view class="tabbar-text">{{item.text}}</view>
+  </view>
+</view>

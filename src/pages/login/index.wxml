@@ -1,0 +1,28 @@
+<view class="page-shell">
+  <section-card title="小程序登录" caption="当前阶段仅走真实登录链路，不再自动回退 mock。">
+    <view class="section-title">真实登录配置</view>
+    <input class="field" placeholder="请输入真实 clientId" bindinput="onClientIdInput" value="{{clientId}}" />
+    <view class="meta-text">baseUrl：{{baseUrl}}</view>
+    <view class="meta-text">grantType：{{grantType}}</view>
+    <view class="meta-text">appid：{{appid}}</view>
+    <view class="meta-text">微信登录 code：{{hasWechatCode ? '已获取' : '未获取'}}</view>
+
+    <button class="secondary-button" bindtap="refreshWechatCode" style="margin-top: 24rpx;">
+      刷新微信登录 code
+    </button>
+    <button
+      class="primary-button"
+      open-type="getPhoneNumber"
+      bindgetphonenumber="handlePhoneNumberLogin"
+      loading="{{loading}}"
+      style="margin-top: 16rpx;"
+    >
+      手机号授权登录
+    </button>
+
+    <view class="section-caption" style="margin-top: 20rpx;">
+      后端需要可用的 sys_client（grantType 包含 xcx）才能完成真实登录。
+    </view>
+    <view wx:if="{{lastError}}" class="error-text">{{lastError}}</view>
+  </section-card>
+</view>

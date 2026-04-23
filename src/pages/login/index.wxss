@@ -1,0 +1,20 @@
+.field {
+  margin-top: 16rpx;
+  height: 88rpx;
+  padding: 0 24rpx;
+  border-radius: 24rpx;
+  background: #fff7f1;
+}
+
+.meta-text {
+  margin-top: 16rpx;
+  color: #6f5a4d;
+  font-size: 26rpx;
+}
+
+.error-text {
+  margin-top: 20rpx;
+  color: #bb2f2f;
+  font-size: 24rpx;
+  line-height: 1.6;
+}

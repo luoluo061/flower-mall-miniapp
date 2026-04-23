@@ -1,0 +1,19 @@
+<view class="page-shell">
+  <view class="hero-title">购物车</view>
+  <view class="hero-subtitle">优先读取后端 basket；本地草稿仅用于接口异常时的页面演示。</view>
+
+  <view style="height: 24rpx;"></view>
+
+  <view wx:if="{{items.length}}" class="list-gap">
+    <view wx:for="{{items}}" wx:key="basketId" class="section-card">
+      <view class="section-title">{{item.title || ('商品 ' + item.productId)}}</view>
+      <view class="section-caption">数量：{{item.quantity || 1}}</view>
+      <view class="section-caption">价格：{{item.priceText || ('¥' + item.price)}}</view>
+      <view wx:if="{{item.skuId}}" class="section-caption">SKU：{{item.skuId}}</view>
+      <view wx:if="{{item.basketId}}" class="section-caption">basketId：{{item.basketId}}</view>
+    </view>
+    <button class="primary-button" bindtap="openOrderConfirm">去确认订单</button>
+  </view>
+
+  <empty-state wx:else title="购物车为空" description="先从商品详情页加入商品，再回到购物车查看后端 basket 数据。" />
+</view>

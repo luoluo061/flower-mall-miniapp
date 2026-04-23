@@ -1,0 +1,12 @@
+<view class="page-shell">
+  <section-card title="积分页" caption="先提供 points summary 骨架，再补真实 applet-facing ledger。">
+    <view class="hero-title">{{summary.balance || 0}}</view>
+    <view class="hero-subtitle">{{summary.pendingText || "待接接口"}}</view>
+  </section-card>
+
+  <view style="height: 20rpx;"></view>
+
+  <section-card title="待接接口" caption="当前阻塞点">
+    <view wx:for="{{pending}}" wx:key="*this" class="section-caption">{{item}}</view>
+  </section-card>
+</view>

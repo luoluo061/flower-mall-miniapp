@@ -1,0 +1,25 @@
+<view class="home-page">
+  <home-top-header pinned="{{isHeaderPinned}}" />
+
+  <home-hero-banner hero="{{hero}}" bind:cta="handleMockAction" />
+
+  <view id="home-category-sentinel" class="category-sentinel"></view>
+  <view class="category-anchor">
+    <home-category-tabs
+      categories="{{categories}}"
+      active-id="{{activeCategoryId}}"
+      pinned="{{isHeaderPinned}}"
+      bind:change="changeCategory"
+    />
+  </view>
+
+  <home-topic-section
+    wx:for="{{topicSections}}"
+    wx:key="id"
+    topic="{{item}}"
+    bind:cta="handleMockAction"
+    bind:select="handleMockProduct"
+  />
+
+  <home-bottom-footer nav="{{bottomNav}}" />
+</view>

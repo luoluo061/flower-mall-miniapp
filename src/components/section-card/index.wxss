@@ -1,0 +1,21 @@
+.section-card {
+  padding: 28rpx;
+  border-radius: 32rpx;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: 0 12rpx 40rpx rgba(123, 84, 49, 0.08);
+}
+
+.section-header {
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.section-caption {
+  margin-top: 8rpx;
+  color: #8b8178;
+  font-size: 24rpx;
+}

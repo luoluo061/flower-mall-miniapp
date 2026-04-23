@@ -1,0 +1,3 @@
+<view class="editorial {{block.tone || 'warm'}} {{block.layout || 'full'}}">
+  <image class="editorial-image" mode="aspectFill" src="{{block.image}}" />
+</view>

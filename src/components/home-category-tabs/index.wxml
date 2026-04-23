@@ -1,0 +1,11 @@
+<view class="tabs-wrap {{pinned ? 'pinned' : ''}}">
+  <view
+    wx:for="{{categories}}"
+    wx:key="id"
+    class="tab-item {{item.id === activeId ? 'active' : ''}}"
+    data-id="{{item.id}}"
+    bindtap="handleChange"
+  >
+    {{item.name}}
+  </view>
+</view>

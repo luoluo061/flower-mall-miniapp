@@ -1,0 +1,11 @@
+<view class="topic-section">
+  <home-editorial-block
+    block="{{topic.editorial}}"
+    bind:cta="handleCta"
+  />
+
+  <home-product-showcase
+    section="{{topic.showcase}}"
+    bind:select="handleSelect"
+  />
+</view>

@@ -1,0 +1,96 @@
+.custom-tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: calc(173rpx + env(safe-area-inset-bottom));
+  padding: 10rpx 24rpx env(safe-area-inset-bottom);
+  border-top: 1rpx solid rgba(40, 37, 34, 0.08);
+  background: rgb(255, 252, 247);
+  box-sizing: border-box;
+}
+
+.tabbar-item {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8a8178;
+  font-size: 23rpx;
+}
+
+.tabbar-icon {
+  position: relative;
+  width: 42rpx;
+  height: 42rpx;
+  margin-bottom: 16rpx;
+  box-sizing: border-box;
+}
+
+.icon-home,
+.icon-cart {
+  border: 2rpx solid currentColor;
+  border-radius: 8rpx 8rpx 12rpx 12rpx;
+}
+
+.icon-home::before,
+.icon-cart::before {
+  content: "";
+  position: absolute;
+  left: 10rpx;
+  top: -12rpx;
+  width: 18rpx;
+  height: 18rpx;
+  border: 2rpx solid currentColor;
+  border-bottom: 0;
+  border-radius: 999rpx 999rpx 0 0;
+}
+
+.icon-category::before,
+.icon-category::after {
+  content: "";
+  position: absolute;
+  left: 4rpx;
+  right: 4rpx;
+  height: 2rpx;
+  background: currentColor;
+}
+
+.icon-category::before {
+  top: 12rpx;
+}
+
+.icon-category::after {
+  bottom: 12rpx;
+}
+
+.icon-mine {
+  border: 2rpx solid currentColor;
+  border-radius: 50%;
+}
+
+.icon-mine::after {
+  content: "";
+  position: absolute;
+  left: -7rpx;
+  right: -7rpx;
+  bottom: -19rpx;
+  height: 22rpx;
+  border: 2rpx solid currentColor;
+  border-top-left-radius: 999rpx;
+  border-top-right-radius: 999rpx;
+  border-bottom: 0;
+}
+
+.tabbar-text {
+  line-height: 1;
+}
+
+.tabbar-item.active {
+  color: #ee3d00;
+}

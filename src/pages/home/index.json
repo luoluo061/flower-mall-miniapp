@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "Flower Mall",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "home-top-header": "/components/home-top-header/index",
+    "home-hero-banner": "/components/home-hero-banner/index",
+    "home-category-tabs": "/components/home-category-tabs/index",
+    "home-topic-section": "/components/home-topic-section/index",
+    "home-bottom-footer": "/components/home-bottom-footer/index"
+  }
+}

@@ -1,0 +1,12 @@
+<view class="page-shell">
+  <view class="hero-title">{{title}}</view>
+  <view class="hero-subtitle">按 categoryId 拉取商品列表，优先保证 browse 主流程可用。</view>
+
+  <view style="height: 24rpx;"></view>
+
+  <view wx:if="{{products.length}}" class="list-gap">
+    <product-card wx:for="{{products}}" wx:key="id" product="{{item}}" bind:select="openProduct" />
+  </view>
+
+  <empty-state wx:else title="暂无商品" description="请确认当前分类下存在可售商品和 SKU 样例数据。" />
+</view>

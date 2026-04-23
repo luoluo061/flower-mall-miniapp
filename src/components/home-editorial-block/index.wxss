@@ -1,0 +1,18 @@
+.editorial {
+  margin: 0;
+}
+
+.editorial-image {
+  display: block;
+  width: 100%;
+  height: 1185rpx;
+  background: #eee4d9;
+}
+
+.editorial.quiet {
+  margin-top: 0;
+}
+
+.editorial.wide {
+  margin-top: 0;
+}

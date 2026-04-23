@@ -1,0 +1,28 @@
+<view class="showcase">
+  <view class="showcase-tabs">
+    <view
+      wx:for="{{subCategories}}"
+      wx:key="id"
+      class="showcase-tab {{item.id === activeSubCategory ? 'active' : ''}}"
+      data-id="{{item.id}}"
+      bindtap="handleSubCategoryChange"
+    >
+      {{item.name}}
+    </view>
+  </view>
+
+  <view class="product-grid-wrap">
+    <view class="product-grid">
+      <view
+        wx:for="{{section.products}}"
+        wx:key="id"
+        class="product-grid-item"
+      >
+        <home-product-card
+          product="{{item}}"
+          bind:select="handleSelect"
+        />
+      </view>
+    </view>
+  </view>
+</view>

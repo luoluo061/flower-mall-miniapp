@@ -1,0 +1,22 @@
+<view class="page-shell">
+  <section-card title="会员页" caption="member 只展示后端已给出的 level / privilege 结果。">
+    <view class="section-title">{{profile.nickName || profile.name || "当前用户"}}</view>
+    <view class="section-caption">memberLevelId：{{profile.memberLevelId || "待返回"}}</view>
+    <view class="section-caption">isAuth：{{profile.isAuth || 0}}</view>
+  </section-card>
+
+  <view style="height: 20rpx;"></view>
+
+  <section-card title="等级树" caption="来源 /flowerApplet/level/tree">
+    <view wx:if="{{levels.length}}" class="list-gap">
+      <view wx:for="{{levels}}" wx:key="value" class="section-caption">{{item.label || item.name || item.value || item.id || "等级项"}}</view>
+    </view>
+    <empty-state wx:else title="暂无会员等级" description="请确认当前测试账号有可用会员配置。" />
+  </section-card>
+
+  <view style="height: 20rpx;"></view>
+
+  <section-card title="权益概览" caption="来源 /flowerApplet/levelPrivilege/privilege/{id}">
+    <view class="section-caption">{{privilege.levelName || privilege.gradeName || "待接真实 privilege 结构"}}</view>
+  </section-card>
+</view>

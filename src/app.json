@@ -1,0 +1,59 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/category/index",
+    "pages/cart/index",
+    "pages/mine/index",
+    "pages/login/index",
+    "pages/product/list/index",
+    "pages/product/detail/index",
+    "pages/order/confirm/index",
+    "pages/order/list/index",
+    "pages/order/refund/index",
+    "pages/member/index",
+    "pages/points/index",
+    "pages/coupon/index",
+    "pages/transaction/pay-submit/index",
+    "pages/transaction/pay-result/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "Flower Mall",
+    "navigationBarBackgroundColor": "#fbf5ed",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fbf5ed",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "tabBar": {
+    "custom": true,
+    "color": "#7d6d63",
+    "selectedColor": "#EE3D00",
+    "backgroundColor": "#fffaf6",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/category/index",
+        "text": "分类"
+      },
+      {
+        "pagePath": "pages/cart/index",
+        "text": "购物车"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {
+    "empty-state": "/components/empty-state/index",
+    "section-card": "/components/section-card/index",
+    "product-card": "/components/product-card/index"
+  }
+}

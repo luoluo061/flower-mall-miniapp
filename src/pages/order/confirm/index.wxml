@@ -1,0 +1,36 @@
+<view class="page-shell">
+  <view class="hero-title">确认订单</view>
+  <view class="hero-subtitle">前端只提交订单输入，不在本地重算优惠、会员和支付规则。</view>
+
+  <view style="height: 24rpx;"></view>
+
+  <view wx:if="{{items.length}}" class="list-gap">
+    <view wx:for="{{items}}" wx:key="productId" class="section-card">
+      <view class="section-title">{{item.title}}</view>
+      <view class="section-caption">数量：{{item.quantity}}</view>
+      <view class="section-caption">单价：{{item.priceText || ('¥' + item.price)}}</view>
+    </view>
+  </view>
+
+  <view style="height: 20rpx;"></view>
+
+  <section-card title="履约信息" caption="地址、配送和保温棉字段直接提交给后端，前端不重写运费逻辑。">
+    <view class="section-caption">下单模式：{{mode}}</view>
+    <picker mode="selector" range="{{addresses}}" range-key="displayText" bindchange="onAddressChange">
+      <view class="field">收货地址：{{addrIdText}}</view>
+    </picker>
+    <picker mode="selector" range="{{deliveries}}" range-key="displayText" bindchange="onDeliveryChange">
+      <view class="field">配送方式：{{dvyIdText}}</view>
+    </picker>
+    <input class="field" type="number" placeholder="保温棉数量" value="{{insulationNum}}" bindinput="onInsulationInput" />
+  </section-card>
+
+  <view style="height: 20rpx;"></view>
+
+  <section-card title="订单备注" caption="remarks 会原样提交给后端。">
+    <input class="field" placeholder="给门店或履约人员的备注" bindinput="onRemarkInput" value="{{remark}}" />
+    <view class="section-caption" style="margin-top: 16rpx;">当前金额展示：{{amountText}}</view>
+  </section-card>
+
+  <button class="primary-button" style="margin-top: 20rpx;" bindtap="submitOrder">提交订单</button>
+</view>

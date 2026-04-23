@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "home-product-card": "/components/home-product-card/index"
+  }
+}

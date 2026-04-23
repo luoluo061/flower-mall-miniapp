@@ -1,0 +1,13 @@
+<view class="bottom-footer">
+  <view class="footer-lines">
+    <view class="footer-line">© 美立甄选 2026 版权所有</view>
+    <view class="footer-line">电子营业执照　沪ICP备xxxxxxxx号-xxX</view>
+    <view class="footer-line">沪公网安备 xxxxxxxxxxxxxx号</view>
+  </view>
+
+  <image
+    class="footer-logo"
+    mode="aspectFit"
+    src="/assets/home/home-logo-footer-full.jpg"
+  />
+</view>

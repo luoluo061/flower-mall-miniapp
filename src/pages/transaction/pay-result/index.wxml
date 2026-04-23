@@ -1,0 +1,13 @@
+<view class="page-shell">
+  <section-card title="支付结果刷新" caption="当前页面只刷新订单状态，不直接处理微信支付回调。">
+    <view class="section-caption">orderId：{{orderId}}</view>
+    <button class="primary-button" style="margin-top: 20rpx;" bindtap="refreshStatus">刷新订单状态</button>
+    <view class="section-caption" style="margin-top: 20rpx; word-break: break-all;">{{resultText}}</view>
+  </section-card>
+
+  <view style="height: 20rpx;"></view>
+
+  <section-card title="待接接口" caption="transaction 当前继续联调的接口。">
+    <view wx:for="{{pending}}" wx:key="*this" class="section-caption">{{item}}</view>
+  </section-card>
+</view>

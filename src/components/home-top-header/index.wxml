@@ -1,0 +1,15 @@
+<view class="top-header {{pinned ? 'pinned' : ''}}">
+  <view class="header-pill header-left">
+    <view class="line-icon line-icon-search"></view>
+    <view class="pill-divider"></view>
+    <view class="line-icon line-icon-bag"></view>
+  </view>
+
+  <view class="brand-lockup">
+    <image
+      class="brand-logo"
+      mode="aspectFit"
+      src="{{pinned ? '/assets/home/home-logo-top-dark.svg' : '/assets/home/home-logo-top-white.svg'}}"
+    />
+  </view>
+</view>

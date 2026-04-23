@@ -1,0 +1,45 @@
+{
+  "appid": "wxa1e0edcbbe684f4f",
+  "projectname": "flower-mall-miniapp",
+  "description": "Single-merchant standard mall WeChat mini program frontend",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "src/",
+  "srcMiniprogramRoot": "src/",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": false,
+    "urlCheck": false,
+    "coverView": true,
+    "checkInvalidKey": true,
+    "showShadowRootInWxmlPanel": true,
+    "compileHotReLoad": true,
+    "useCompilerPlugins": false,
+    "compileWorklet": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "condition": false,
+    "swc": false,
+    "disableSWC": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "simulatorType": "wechat",
+  "condition": {},
+  "simulatorPluginLibVersion": {},
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "editorSetting": {}
+}

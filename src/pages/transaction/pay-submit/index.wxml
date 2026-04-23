@@ -1,0 +1,9 @@
+<view class="page-shell">
+  <section-card title="提交支付" caption="后端 submitOrder 返回微信支付参数后，前端进入支付联调位置。">
+    <view class="section-caption">orderId：{{orderId}}</view>
+    <view class="section-caption">orderNumber：{{orderNumber || '订单详情未返回 orderNumber，当前使用 orderId'}}</view>
+    <button class="primary-button" style="margin-top: 20rpx;" bindtap="submitPay">请求支付参数</button>
+    <button class="secondary-button" style="margin-top: 16rpx;" bindtap="openPayResult">查看支付结果</button>
+    <view class="section-caption" style="margin-top: 20rpx; word-break: break-all;">{{responseText}}</view>
+  </section-card>
+</view>

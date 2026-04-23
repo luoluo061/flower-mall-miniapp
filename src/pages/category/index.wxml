@@ -1,0 +1,22 @@
+<view class="page-shell">
+  <view class="hero-title">分类浏览</view>
+  <view class="hero-subtitle">只接入主商城 category/product 链路，不引入 legacy 域。</view>
+
+  <view style="height: 24rpx;"></view>
+
+  <view wx:if="{{categories.length}}" class="list-gap">
+    <view
+      wx:for="{{categories}}"
+      wx:key="id"
+      class="section-card"
+      data-id="{{item.id}}"
+      data-name="{{item.displayName || item.categoryName || item.name}}"
+      bindtap="openProductList"
+    >
+      <view class="section-title">{{item.displayName || item.categoryName || item.name || ('分类 ' + item.id)}}</view>
+      <view class="section-caption">进入商品列表，按 categoryId 拉取 product。</view>
+    </view>
+  </view>
+
+  <empty-state wx:else title="暂无分类" description="请检查后端样例数据或本地网络配置。" />
+</view>

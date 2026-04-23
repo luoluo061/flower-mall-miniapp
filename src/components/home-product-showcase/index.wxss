@@ -1,0 +1,107 @@
+/* Product section tuning. Change this block first when adjusting layout. */
+.showcase {
+  /* Whole product card height: image + name + price. */
+  --home-product-card-height: 636rpx;
+
+  /* Product image height. Must be lower than the card height. */
+  --home-product-image-height: 450rpx;
+
+  /* Gap between product cards. */
+  --home-product-grid-gap: 10rpx;
+
+  /* Gap between subcategory bar and product grid. */
+  --home-product-grid-top-gap: 58rpx;
+
+  /* Gap from product grid bottom to next module. This belongs to product section. */
+  --home-product-block-bottom-gap: 180rpx;
+
+  /* Gap from image to product name. */
+  --home-product-name-top: 30rpx;
+
+  /* Gap from product name to price. */
+  --home-product-price-top: 70rpx;
+
+  /* Product text horizontal padding. */
+  --home-product-text-x: 30rpx;
+
+  /* Product text sizes. */
+  --home-product-name-size: 29rpx;
+  --home-product-price-size: 25rpx;
+
+  /* Two-column card width. Usually do not change. */
+  --home-product-card-width: calc((100% - var(--home-product-grid-gap)) / 2);
+
+  margin: 0;
+  padding-bottom: var(--home-product-block-bottom-gap);
+  background: rgb(255, 252, 247);
+  box-sizing: border-box;
+}
+
+.showcase-tabs {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 112rpx;
+  padding: 0 30rpx;
+  background: rgb(255, 252, 247);
+  box-sizing: border-box;
+}
+
+.showcase-tabs::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5rpx;
+  background: rgba(44, 40, 36, 0.14);
+}
+
+.showcase-tab {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #77716b;
+  font-size: 28rpx;
+  letter-spacing: 0.03em;
+}
+
+.showcase-tab.active {
+  color: #ee3d00;
+  font-weight: 600;
+}
+
+.showcase-tab.active::after {
+  content: "";
+  position: absolute;
+  left: 90rpx;
+  right: 90rpx;
+  bottom: 0;
+  height: 5rpx;
+  background: #ee3d00;
+  z-index: 1;
+}
+
+.product-grid-wrap {
+  padding-top: var(--home-product-grid-top-gap);
+  background: rgb(255, 252, 247);
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--home-product-grid-gap);
+  background: rgb(255, 252, 247);
+}
+
+.product-grid-item {
+  width: var(--home-product-card-width);
+  height: var(--home-product-card-height);
+  min-width: 0;
+  overflow: hidden;
+  background: #f6f1eb;
+  box-sizing: border-box;
+}

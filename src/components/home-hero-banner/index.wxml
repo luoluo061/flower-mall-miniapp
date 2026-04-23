@@ -1,0 +1,11 @@
+<view class="hero">
+  <image class="hero-image" mode="aspectFill" src="{{hero.image}}" />
+  <view class="hero-mask"></view>
+
+  <view class="progress-wrap">
+    <view class="progress-track">
+      <view class="progress-fill" style="width: {{heroProgressPercent}}%;"></view>
+    </view>
+  </view>
+  <view class="scroll-cue">向下</view>
+</view>

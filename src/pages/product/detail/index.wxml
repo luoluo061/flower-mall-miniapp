@@ -1,0 +1,30 @@
+<view class="page-shell">
+  <section-card title="{{product.displayName || product.productName || product.name || '商品详情'}}" caption="商品、SKU、详情以 flower-sharing 返回为准。">
+    <view class="section-title">{{priceText}}</view>
+    <view class="section-caption">{{stockText}}</view>
+    <view class="section-caption">已售 {{product.soldNum || 0}}</view>
+    <view wx:if="{{detail && detail.contentText}}" class="section-caption">{{detail.contentText}}</view>
+  </section-card>
+
+  <view style="height: 20rpx;"></view>
+
+  <section-card title="SKU 选择" caption="请选择一个 SKU 后加入购物车或立即购买。">
+    <view wx:if="{{skus.length}}" class="chip-row">
+      <view
+        wx:for="{{skus}}"
+        wx:key="skuId"
+        class="chip"
+        data-sku="{{item}}"
+        bindtap="selectSku"
+      >
+        {{item.displayName || item.skuName || item.name || ('SKU ' + (item.skuId || item.id))}}
+      </view>
+    </view>
+    <empty-state wx:else title="暂无 SKU" description="当前商品暂未返回可用 SKU。" />
+  </section-card>
+
+  <view style="display:flex; gap:16rpx; margin-top: 20rpx;">
+    <button class="secondary-button" bindtap="addToCart">加入购物车</button>
+    <button class="primary-button" bindtap="buyNow">立即购买</button>
+  </view>
+</view>

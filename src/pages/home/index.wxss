@@ -1,0 +1,19 @@
+.home-page {
+  min-height: 100vh;
+  padding-bottom: 32rpx;
+  background: rgb(255, 252, 247);
+  color: #27231f;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.category-sentinel {
+  height: 0;
+}
+
+.category-anchor {
+  position: sticky;
+  top: calc(env(safe-area-inset-top) + 130rpx);
+  z-index: 39;
+}

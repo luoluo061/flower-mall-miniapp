@@ -1,0 +1,24 @@
+<view class="page-shell">
+  <view class="hero-title">订单中心</view>
+  <view class="hero-subtitle">订单列表、支付结果刷新、物流展示与退款入口都从这里回流。</view>
+
+  <view style="height: 24rpx;"></view>
+
+  <view wx:if="{{orders.length}}" class="list-gap">
+    <view wx:for="{{orders}}" wx:key="orderId" class="section-card">
+      <view class="section-title">订单 {{item.orderNumber || item.orderNo || item.orderId}}</view>
+      <view class="section-caption">状态：{{item.statusText || item.status || '待状态映射'}}</view>
+      <view class="section-caption">支付方式：{{item.payTypeText || '待确认支付方式'}}</view>
+      <view class="section-caption">实付：¥{{item.actualTotal || item.payAmount || item.totalAmount || '--'}}</view>
+      <view class="section-caption">运费：¥{{item.freightAmount || '--'}}</view>
+      <view class="section-caption">物流：{{item.fulfillment.displayText || '待接 orderDvy 数据'}}</view>
+      <view wx:if="{{item.remarks}}" class="section-caption">备注：{{item.remarks}}</view>
+      <view style="display:flex; gap:16rpx; margin-top: 16rpx;">
+        <button class="secondary-button" data-orderid="{{item.orderId}}" bindtap="openPayResult">刷新支付结果</button>
+        <button class="primary-button" data-orderid="{{item.orderId}}" bindtap="openRefund">申请退款</button>
+      </view>
+    </view>
+  </view>
+
+  <empty-state wx:else title="暂无订单" description="先从商品详情进入确认单，完成最小建单链路。" />
+</view>

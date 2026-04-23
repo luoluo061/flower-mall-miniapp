@@ -1,0 +1,40 @@
+.tabs-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 125rpx;
+  padding: 0 30rpx;
+  background: rgb(255, 252, 247);
+  border-bottom: 0;
+  backdrop-filter: none;
+  transition: none;
+  box-sizing: border-box;
+}
+
+.tabs-wrap.pinned {
+  background: rgb(255, 252, 247);
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+.tab-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 4rpx;
+  color: #77716b;
+  font-size: 29rpx;
+  letter-spacing: 0.03em;
+}
+
+.tab-item.active {
+  color: #ee3d00;
+  font-weight: 600;
+}
+
+.tab-item.active::after {
+  display: none;
+}
